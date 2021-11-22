@@ -1,7 +1,7 @@
 # AirQuant Docs
 By Ashkan Pakzad https://ashkanpakzad.github.io
 
-See [/readme.md](/readme.md) before reading this document regarding install, about and purpose.
+See [/readme.md](/ashkanpakzad/airquant/readme.md) before reading this document regarding install, about and purpose.
 
 
 This software primarily revolves around the [library/AirQuant.m](library/AirQuant.m) class. Every CT case will exist as a new AirQuant class object. When a case is loaded in, it is first initialised, performing a number of checks and short processes.
