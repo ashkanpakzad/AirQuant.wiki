@@ -46,7 +46,7 @@ AQ = AirQuant(savename);
 PlotAirway3(AQ, 41)
 ```
 
-![Example result of graph plot](./github_demo_airway3.png)
+![Example result of graph plot](images/github_demo_airway3.png)
 
 ### s = OrthoViewAirway(obj, link_index)
 Interactively view the interpolated airway slices of a particular branch.
@@ -64,4 +64,4 @@ AQ = AirQuant(savename);
 s = OrthoViewAirway(AQ, 41)
 ```
 
-![Example result of graph plot](./github_demo_ortho.png)
+![Example result of graph plot](images/github_demo_ortho.png)
