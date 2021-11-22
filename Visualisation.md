@@ -24,8 +24,8 @@ figure;
 PlotMap3D(AQ, 'lobe');
 ```
 
-![Example result of generation plot](./github_demo_gen3d.png)
-![Example result of lobe plot](./github_demo_lobe3d.png)
+![Example result of generation plot](images/github_demo_gen3d.png)
+![Example result of lobe plot](images/github_demo_lobe3d.png)
 
 
 ### View3D(obj, mode)
@@ -49,8 +49,8 @@ figure;
 PlotMap3D(AQ, 'lobe');
 ```
 
-![Example result of view3d for generations](./github_demo_view3dgen.png)
-![Example result of view3d for lobes](./github_demo_view3dlobe.png)
+![Example result of view3d for generations](images/github_demo_view3dgen.png)
+![Example result of view3d for lobes](images/github_demo_view3dlobe.png)
 
 
 ### PlotSegSkel(obj)
@@ -66,7 +66,7 @@ figure;
 PlotSegSkel(AQ);
 ```
 
-![Example result of segskel](./github_demo_skel3d.png)
+![Example result of segskel](images/github_demo_skel3d.png)
 
 ## Graph
 
@@ -83,7 +83,7 @@ figure;
 plot(AQ);
 ```
 
-![Example result of graph plot](./github_demo_graph.png)
+![Example result of graph plot](images/github_demo_graph.png)
 
 ### PlotTree(obj)
 Plot the skeleton with all graph information. Airways are numbered by their index.
@@ -98,7 +98,7 @@ figure;
 PlotTree(AQ);
 ```
 
-![Example result of plot tree](./github_demo_tree.png)
+![Example result of plot tree](images/github_demo_tree.png)
 
 ### PlotSplineTree(obj)
 Plot all the splines that are fit to the airway skeleton. The colour of each spline is random, but useful for distinguishing.
@@ -119,7 +119,7 @@ figure;
 PlotSplineTree(AQ);
 ```
 
-![Example result of graph diameter plot](./github_demo_splinetree.png)
+![Example result of graph diameter plot](images/github_demo_splinetree.png)
 
 ### GraphPlotDiameter(obj)
 Plot the airway digraph where edges line thickness correspond proportionally to the average diameter of each airway.
@@ -136,4 +136,4 @@ figure;
 GraphPlotDiameter(AQ);
 ```
 
-![Example result of graph diameter plot](./github_demo_avgd.png)
+![Example result of graph diameter plot](images/github_demo_avgd.png)
