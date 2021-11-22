@@ -47,7 +47,7 @@ There are 3 listed steps to this process. The first two involve numerous loops o
 
 The FWHMesl method in essence treats the 1D intesity profile across the wall as a bell shaped peak from which the inner edge is idenitified by the left [FWHM](https://en.wikipedia.org/wiki/Full_width_at_half_maximum) and the outer edge by the right FWHM. However, this profile can be noisy and is therefore made more robust by using information from the interpolated segmentation where the wall is expected to be near the edge of the segmentation. Note that the interpolated segmentation is no longer binary but is now continuous between [0, 1]. This figure illustrates how the method works to supplement the text.
 
-![FWHMesl method figure](./fwhmesl.png)
+![FWHMesl method figure](images/fwhmesl.png)
 *(a) Interpolated CT showing showing raycast lines from centre where the 1D profile is captured. (b) the equivalent interpolated segmentation. (c) the 1D intensity of the CT showing the bell shape. (d) the 1D intensity of the segmentation along the same cast ray in the CT. L_B and  W_B mark the lumen and wall boundary respectively. P_A marks the wall peak, also known as the peak attenuation point.*
 
 
