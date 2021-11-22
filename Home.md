@@ -12,9 +12,7 @@ As most of the code behind this software is in [library/AirQuant.m](library/AirQ
 Example use can also be found in [scripts/](../scripts/) and example data is in [data/](../data/).
 
 
-
-
-# Contents:
+# Contents
  * [Data, Initialisation & Batching](/docs/basic.md) - prepping data and initialisation an AirQuant object.
  * [PTKskel: Skeletonisation](/docs/skel.md) - Skeletonisation and the packaged algorithm.
  * [CT Airway Interpolation](/docs/interp.md) - Interpolation of the CT along the airway principal axis.
