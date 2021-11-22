@@ -14,11 +14,9 @@ Example use can also be found in [scripts/](../scripts/) and example data is in 
 
 # Contents
  * [Data, Initialisation & Batching](wiki/Basic-Use) - prepping data and initialisation an AirQuant object.
- * [PTKskel: Skeletonisation](/docs/skel.md) - Skeletonisation and the packaged algorithm.
- * [CT Airway Interpolation](/docs/interp.md) - Interpolation of the CT along the airway principal axis.
- * [FWHMesl method](/docs/fwhm.md) - Measuring the airway.
- * [Tapering Metrics](/docs/taper.md) - Tapering metrics that can be generated.
- * [Visualisation](/docs/vis.md) - Methods for visualising global data.
- * [Segmental Visualisation](/docs/segvis.md) - Methods for visualising data for individual segments.
-
- * [Future Ambitions](/docs/future.md) - watch this space.
+ * [PTKskel: Skeletonisation](wiki/Skeletonisation) - Skeletonisation and the packaged algorithm.
+ * [CT Airway Interpolation](wiki/CT-Airway-interpolation) - Interpolation of the CT along the airway principal axis.
+ * [FWHMesl method](wiki/FWHMesl-method) - Measuring the airway.
+ * [Tapering Metrics](wiki/Tapering-Metrics) - Tapering metrics that can be generated.
+ * [Visualisation](wiki/Visualisation) - Methods for visualising global data.
+ * [Segmental Visualisation](wiki/Segmental-Visualisation) - Methods for visualising data for individual segments.
