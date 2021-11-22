@@ -28,7 +28,7 @@ figure;
 h = PlotSplineVecs(AQ, 2, 41)
 ```
 
-![Example result of graph plot](https://github.com/ashkanpakzad/airquant/docs/github_demo_splinevec.png)
+![Example result of graph plot](images/github_demo_splinevec.png)
 
 
 
