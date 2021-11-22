@@ -28,7 +28,7 @@ figure;
 h = PlotSplineVecs(AQ, 2, 41)
 ```
 
-![Example result of graph plot](./github_demo_splinevec.png)
+![Example result of graph plot](docs/github_demo_splinevec.png)
 
 ### PlotAirway3(obj, link_index)
 Interactively scroll through the interpolated airway slices of a particular branch. The computed inner and outer airway wall edge are overlaid on top with further information shown at the top in the yellow bar. In slices where measurements failed, no overlay is shown.
